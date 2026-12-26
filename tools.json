@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Chair utilisation",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Booked hours",
+    "default": 118.0
+   },
+   {
+    "label": "Available hours",
+    "default": 144.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Revenue per chair",
+  "unit": "\u20ac/week",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 8600.0
+   },
+   {
+    "label": "Chairs",
+    "default": 6.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Average ticket",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 8600.0
+   },
+   {
+    "label": "Clients",
+    "default": 172.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Rebooking rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Rebooked",
+    "default": 104.0
+   },
+   {
+    "label": "Clients",
+    "default": 172.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Retail attach",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Retail buyers",
+    "default": 38.0
+   },
+   {
+    "label": "Clients",
+    "default": 172.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Product cost per client",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Product spend (\u20ac)",
+    "default": 690.0
+   },
+   {
+    "label": "Clients",
+    "default": 172.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "No-show loss",
+  "unit": "\u20ac/week",
+  "fields": [
+   {
+    "label": "No-shows",
+    "default": 7.0
+   },
+   {
+    "label": "Average ticket (\u20ac)",
+    "default": 50.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Stylist commission",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Service revenue (\u20ac)",
+    "default": 7400.0
+   },
+   {
+    "label": "Commission (%)",
+    "default": 32.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "New client share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "New clients",
+    "default": 29.0
+   },
+   {
+    "label": "Clients",
+    "default": 172.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Colour margin",
+  "unit": "\u20ac/service",
+  "fields": [
+   {
+    "label": "Price (\u20ac)",
+    "default": 85.0
+   },
+   {
+    "label": "Product+time cost (\u20ac)",
+    "default": 34.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Quiet day discount need",
+  "unit": "extra clients",
+  "fields": [
+   {
+    "label": "Empty slots",
+    "default": 14.0
+   },
+   {
+    "label": "Fill target (%)",
+    "default": 60.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Monthly chair rent value",
+  "unit": "\u20ac/chair",
+  "fields": [
+   {
+    "label": "Monthly revenue (\u20ac)",
+    "default": 37200.0
+   },
+   {
+    "label": "Chairs",
+    "default": 6.0
+   },
+   {
+    "label": "Rent share (%)",
+    "default": 12.0
+   }
+  ],
+  "expr": "a/b*c/100"
+ }
+]
